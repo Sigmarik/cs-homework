@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculator", "Calculator\Calculator.csproj", "{E33A992D-7ACF-4C37-AB70-F6358D4C7AC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E33A992D-7ACF-4C37-AB70-F6358D4C7AC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E33A992D-7ACF-4C37-AB70-F6358D4C7AC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E33A992D-7ACF-4C37-AB70-F6358D4C7AC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E33A992D-7ACF-4C37-AB70-F6358D4C7AC5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
