@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inheritance", "Inheritance\Inheritance.csproj", "{4FFCD2FF-BC75-413D-80E0-7EBDAEC4688B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4FFCD2FF-BC75-413D-80E0-7EBDAEC4688B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FFCD2FF-BC75-413D-80E0-7EBDAEC4688B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FFCD2FF-BC75-413D-80E0-7EBDAEC4688B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FFCD2FF-BC75-413D-80E0-7EBDAEC4688B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
